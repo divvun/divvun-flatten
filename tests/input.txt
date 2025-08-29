@@ -1,0 +1,49 @@
+"<Lodden>"
+	"lodden" N Sem/Act Sg Nom <W:0.0> #1->2 @SUBJ> "lodden"phon
+: 
+"<lea>"
+	"leat" <mv> V <TH-Nom-Any> <mielde> <OR-Loc-HumGroup> <OR-eret-Plc> <dušše><TH-Inf> <árvvus> <LO-Loc-johtu><DE-Ill-Plc> <AT-Loc-Mat> <AT-Abe-Any> <AT-Nom-Any> <AT-Nom-Adj><EX-Ill-Ani> <PO-Loc-Hum> <PO-Gen-Hum> <MA-mielde-Any> <MA-Adv-Manner> <XT-Gen-Measr> <LO-maŋŋil-Time> <LO-Acc-Time> <LO-Loc-Time> <CO-Com-Ani> <ID-Nom-Any> <TH-Nom-Any><RO-Ess-Any><EX-Ill-Any> <EX-Ill-Ani><TH-Nom-Adj> <EX-Ill-Ani> <TH-Nom-Obj><RE-Ill-Ani> <LO-Loc-Any> <AktioEss> <BE-Ill-Ani><PU-Ess-Any> <RO-Ess-Any><PU-Ill-Act> <RO-Ess-Any> <Inf> IV Ind Prs Sg3 <W:0.0> #2->0 @FMV "lea"phon
+: 
+"<okta>"
+	"okta" Num Sg Nom <W:0.0> #3->4 @>N "okta"phon
+: 
+"<oassi>"
+	"oassi" N <PV-Loc-Any> Sem/Part Sg Nom <W:0.0> #4->2 @<SPRED "oassi"phon
+: 
+"<sámi>"
+	"sápmi" N Sem/Hum_Lang Sg Gen <W:0.0> #5->6 @>N "sámi"phon
+: 
+"<árbevirolašmáhtus>"
+	"árbevirolašmáhttu" N Sem/Prod-cogn Sg Loc <W:0.0> #6->4 @N< "árbevirolašmáhtus"phon
+: 
+"<mii>"
+	"mii" Pron Rel Sg Nom <W:0.0> #7->8 @SUBJ> "mii"phon
+: 
+"<čatná>"
+	"čatnat" <mv> V <TH-Acc-Any><gitta> <TH-Acc-Any><ovdan> <PA-Acc-Any><RF-Ill-Any> <TH-Acc-Any> TV Ind Prs Sg3 <W:0.0> #8->6 @FS-N< "čatná"phon
+: 
+"<oktii>"
+	"oktii" Adv Sem/Time <W:0.0> #9->8 @<ADVL "oktii"phon
+: 
+"<giela>"
+	"giella" N Sem/Lang_Tool Sg Acc <W:0.0> #10->8 @<OBJ "giela"phon
+"<,>"
+	"," CLB <W:0.0> #11->10 ","phon
+: 
+"<kultuvrra>"
+	"kultuvra" N Sem/Domain Sg Acc <W:0.0> #12->10 @<OBJ "kultuvrra"phon
+"<,>"
+	"," CLB <W:0.0> #13->12 ","phon
+: 
+"<searvevuođa>"
+	"searvevuohta" N Sem/Rel Sg Acc <W:0.0> #14->8 @<OBJ "searvevuođa"phon
+: 
+"<ja>"
+	"ja" CC <W:0.0> #15->14 @CNP "ja"phon
+: 
+"<gullevašvuođa>"
+	"gullevašvuohta" N <PO-Ill-Any> Sem/Feat Sg Acc <W:0.0> #16->8 @<OBJ "gullevašvuođa"phon
+"<.>"
+	"." CLB <W:0.0> #17->2 "."phon
+:\n
+
